@@ -1,0 +1,45 @@
+# Builds a Google-readable page for every product (hy/ru/en) and the sitemap.
+# Runs every night and on the "Run workflow" button in the Actions tab.
+name: Product pages
+
+on:
+  schedule:
+    - cron: '0 23 * * *'   # 03:00 Yerevan time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'prod.html'
+      - 'ru/prod.html'
+      - 'en/prod.html'
+      - 'build-product-pages.mjs'
+      - '.github/workflows/product-pages.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: product-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build product pages
+        run: node build-product-pages.mjs
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add -A p ru/p en/p sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No product changes"
+          else
+            git commit -m "Update product pages"
+            git push
+          fi
