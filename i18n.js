@@ -75,7 +75,7 @@
             order_ok: 'Ձեր պատվերն ընդունված է։ Շնորհակալություն գնումների համար: Մեր աշխատակիցը շուտով կկապնվի ձեզ հետ',
             /* com.html */
             back_home: '← Գլխավոր',
-            title_com: 'Michelle | Մեր մասին',
+            title_com: 'Մեր մասին և խանութների հասցեները | Michelle Perfume Երևան',
             about_text: 'Մենք ստեղծում ենք բացառիկ բույրեր, որոնք ընդգծում են ձեր յուրահատկությունն ու ոճը։ Յուրաքանչյուր կաթիլ պատմում է իր պատմությունը։',
             mas_mas: 'Մեզ մոտ գործում է ՄԱՍ-ՄԱՍ վճարման համակարգ՝ ՀԵՇՏ ՈՒ ԱՐԱԳ։'
         },
@@ -131,7 +131,7 @@
             added: 'Product added to cart.',
             order_ok: 'Your order has been received. Thank you for your purchase! Our staff will contact you shortly.',
             back_home: '← Home',
-            title_com: 'Michelle | About us',
+            title_com: 'About Us and Store Locations | Michelle Perfume Yerevan',
             about_text: 'We create exclusive fragrances that highlight your uniqueness and style. Every drop tells its own story.',
             mas_mas: 'We offer a PART-BY-PART payment system: EASY AND FAST.'
         },
@@ -187,7 +187,7 @@
             added: 'Товар добавлен в корзину.',
             order_ok: 'Ваш заказ принят. Спасибо за покупку! Наш сотрудник скоро свяжется с вами.',
             back_home: '← Главная',
-            title_com: 'Michelle | О нас',
+            title_com: 'О нас и адреса магазинов | Michelle Perfume Ереван',
             about_text: 'Мы создаём эксклюзивные ароматы, которые подчёркивают вашу уникальность и стиль. Каждая капля рассказывает свою историю.',
             mas_mas: 'У нас действует система оплаты ЧАСТЯМИ: ЛЕГКО И БЫСТРО.'
         }
